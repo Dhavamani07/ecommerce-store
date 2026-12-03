@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Product Details</title>
+    <style>
+        body {
+            font-family: Arial;
+            background: #f4f4f4;
+            text-align: center;
+            padding: 30px;
+        }
+
+        .container {
+            background: white;
+            max-width: 450px;
+            margin: auto;
+            padding: 25px;
+            border-radius: 12px;
+            box-shadow: 0 2px 10px #ccc;
+        }
+
+        img {
+            width: 100%;
+            max-height: 250px;
+            object-fit: cover;
+        }
+
+        a {
+            display: inline-block;
+            background: #007bff;
+            color: white;
+            padding: 10px 20px;
+            text-decoration: none;
+            border-radius: 5px;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+
+        {% if product.image %}
+        <img src="{{ product.image }}" alt="{{ product.name }}">
+        {% endif %}
+
+        <h1>{{ product.name }}</h1>
+
+        <p>{{ product.description }}</p>
+
+        <h2>Price: ₹{{ product.price }}</h2>
+
+        <p>Available Stock: {{ product.stock }}</p>
+
+        <a href="{% url 'add_to_cart' product.id %}">
+    Add to Cart 🛒
+</a>
+
+        <a href="/">Back to Home</a>
+
+    </div>
+
+</body>
+</html>

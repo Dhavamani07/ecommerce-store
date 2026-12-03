@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Order Successful</title>
+    <style>
+        body {
+            font-family: Arial;
+            background: #f4f4f4;
+            text-align: center;
+            padding: 50px;
+        }
+
+        .container {
+            background: white;
+            max-width: 500px;
+            margin: auto;
+            padding: 30px;
+            border-radius: 12px;
+        }
+
+        h1 {
+            color: green;
+        }
+
+        a {
+            display: inline-block;
+            background: blue;
+            color: white;
+            padding: 12px 20px;
+            text-decoration: none;
+            border-radius: 5px;
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+
+    <h1>Order Placed Successfully!</h1>
+
+    <h3>Thank You, {{ name }}!</h3>
+
+    <p>Delivery Address: {{ address }}</p>
+    <p>Phone: {{ phone }}</p>
+
+    <h2>Total: ₹{{ total }}</h2>
+
+    <a href="/">Continue Shopping</a>
+
+</div>
+
+</body>
+</html>
