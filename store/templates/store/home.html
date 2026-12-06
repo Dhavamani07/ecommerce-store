@@ -137,7 +137,9 @@
 
         </div>
         {% empty %}
-        <p>No products available.</p>
+        <p style="text-align:center; color:#64748b; font-size:18px;">
+    No products found. Please try another category or search.
+</p>
         {% endfor %}
     </div>
     <form method="GET" action="{% url 'home' %}" style="text-align:center; margin:20px;">
