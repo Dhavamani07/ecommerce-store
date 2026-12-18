@@ -10,20 +10,22 @@ def home(request):
     query = request.GET.get('search')
     category = request.GET.get('category')
 
-    products = Product.objects.all()
+    products = Product.objects.none()
 
-    if query:
-        products = products.filter(name__icontains=query)
+    if query or category:
+        products = Product.objects.all()
 
-    if category:
-        products = products.filter(category__iexact=category)
+        if query:
+            products = products.filter(name__icontains=query)
+
+        if category:
+            products = products.filter(category__iexact=category)
 
     return render(request, 'store/home.html', {
         'products': products,
         'query': query,
         'category': category
     })
-
 def product_detail(request, id):
     product = get_object_or_404(Product, id=id)
     return render(request, 'store/product_detail.html', {
