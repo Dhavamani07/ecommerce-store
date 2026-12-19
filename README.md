@@ -21,3 +21,13 @@ A simple E-Commerce website developed using Python and Django.
 
 ## Developer
 Dhavamani S
+
+E-Commerce Store
+
+Live Demo:
+
+https://ecommerce-store-3-htf7.onrender.com
+
+GitHub Repository:
+
+https://github.com/Dhavamani07/ecommerce-store
